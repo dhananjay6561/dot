@@ -116,7 +116,7 @@ val fetchGlyphSdk = tasks.register("fetchGlyphSdk") {
 tasks.named("preBuild") { dependsOn(fetchGlyphSdk) }
 
 dependencies {
-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
     implementation(composeBom)
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.foundation:foundation")
